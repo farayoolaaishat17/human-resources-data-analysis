@@ -80,6 +80,16 @@ This project demonstrated how employee data can be used to identify workforce pa
 
 One of my key takeaways was that employee departures cannot be explained by a single factor. Analysing multiple employee characteristics provides a broader understanding of workforce trends and highlights areas that require further investigation.
 
+### Dashboard
+
+### Part 1
+![HR Dashboard Part 1]
+(humanresourcesdashboard1.PNG)
+
+### Part 2
+![HR Dashboard Part 2]
+(humanresourcesdashboard2.PNG)
+
 ---
 
 Tools: Microsoft Excel | Data Analysis | PivotTables | Data Visualisation
