@@ -83,12 +83,10 @@ One of my key takeaways was that employee departures cannot be explained by a si
 ### Dashboard
 
 ### Part 1
-![HR Dashboard Part 1]
-(./humanresourcesdashboard1.PNG)
+![HR Dashboard - Part 1](./humanresourcesdashboard1.PNG)
 
 ### Part 2
-![HR Dashboard Part 2]
-(./humanresourcesdashboard2.PNG)
+![HR Dashboard - Part 2](./humanresourcesdashboard2.PNG)
 
 ---
 
